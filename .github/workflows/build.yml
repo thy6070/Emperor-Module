@@ -39,7 +39,7 @@ jobs:
           mkdir -p dist/zygisk
           cp target/aarch64-linux-android/release/libzygisk.so dist/zygisk/arm64-v8a.so
           cp "$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/libc++_shared.so" dist/zygisk/
-          cp module.prop customize.sh cli ssaid.sh values.sh files.sh dist/
+          cp module.prop customize.sh post-fs-data.sh cli ssaid.sh values.sh files.sh dist/
           ( cd dist && zip -qr ../Emperor-Module.zip . )
           ls -l Emperor-Module.zip
       - name: Release
