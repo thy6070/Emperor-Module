@@ -1,1 +1,1 @@
-{"version":"v1.5","versionCode":1500,"zipUrl":"https://github.com/thy6070/Emperor-Module/releases/latest/download/Emperor-Module.zip","changelog":"引擎全流程日志；模块名与覆盖修复"}
+{"version": "v3.10", "versionCode": 310, "zipUrl": "https://github.com/thy6070/Emperor-Module/releases/latest/download/Emperor-Module.zip", "changelog": "纯 Rust 模块（修复 libc++_shared 加载失败）；cpuinfo 全局挂载；模块页云更新弹窗"}
