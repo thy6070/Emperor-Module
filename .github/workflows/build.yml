@@ -23,9 +23,9 @@ jobs:
             V="${GITHUB_REF_NAME#v}"
             sed -i "s/^version=.*/version=${GITHUB_REF_NAME}/" module/module.prop
             sed -i "s/^versionCode=.*/versionCode=$(echo $V | tr -d '.')/" module/module.prop
-  # update.json 也要同步，否则 App 里的"最新版本"是假的
-  sed -i "s/\"version\": *\"[^\"]*\"/\"version\": \"${GITHUB_REF_NAME}\"/" update.json || true
-  sed -i "s/\"versionCode\": *[0-9]*/\"versionCode\": $(echo $V | tr -d '.')/" update.json || true
+            # update.json 也要同步，否则 App 里的"最新版本"是假的
+            sed -i "s/\"version\": *\"[^\"]*\"/\"version\": \"${GITHUB_REF_NAME}\"/" update.json || true
+            sed -i "s/\"versionCode\": *[0-9]*/\"versionCode\": $(echo $V | tr -d '.')/" update.json || true
             echo "module.prop now:"; cat module/module.prop
           fi
       - name: Build zygisk (Rust)
